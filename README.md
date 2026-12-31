@@ -11,7 +11,7 @@
 View the interactive dashboard on [Tableau Public](https://public.tableau.com/app/profile/reshma.haridhas/viz/LuluHypermarketSalesAnalysis/LuluHypermarketSalesAnalysisDashboard-FestivalCityin2024)
 
 ## 🖼️Tableau Dashboard
-
+![](dashboard/lulu_hypermarket_sales_analysis_festival_city.png)
 
 ## 📓Kaggle Notebook
 https://www.kaggle.com/code/reshmaharidhas/lulu-hypermarket-sales-analysis
