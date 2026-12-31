@@ -7,11 +7,38 @@
   <img alt="GitHub License" src="https://img.shields.io/github/license/reshmaharidhas/Lulu-Hypermarket-Sales-Analysis?labelColor=%23000000">
 </p>
 
+## 💻Project Overview
+This is an end-to-end sales analytics project analyzing over 20000+ synthetic records of completed transactions in Lulu Hypermarkets across Dubai between January 2022 and December 2026 with price details, quantity of orders, sales channel, payment methods in 3 major categories such as Groceries & Fresh foods, Electronics, and Home & living.
+
+## 🗂️Dataset
+- Source: The dataset used in this analysis is **synthetic data generated using AI**. While the records do not represent real-world individuals or transactions, the data was structured to simulate realistic business patterns, edge cases, and distributions for analytical practice.
+- Dataset URL: https://www.kaggle.com/datasets/reshmaharidhas/lulu-hypermarket-dubai-sales
+- Size: 21154 rows, 20 columns
+
+## 💻Business Objectives
+- Identify the reasons for decline of Net Sales at the Festival City store in the year 2024
+- Explore the most sold and least sold products and categories at the Festival City branch in 2024
+- Identify the profit growth rate at the Festival City store in 2024
+
 ## 💻Interactive dashboard
 View the interactive dashboard on [Tableau Public](https://public.tableau.com/app/profile/reshma.haridhas/viz/LuluHypermarketSalesAnalysis/LuluHypermarketSalesAnalysisDashboard-FestivalCityin2024)
 
 ## 🖼️Tableau Dashboard
 ![](dashboard/lulu_hypermarket_sales_analysis_festival_city.png)
+
+## 📌KPI
+- Total Net Sales
+- Total orders
+- Average Order Value
+- Total Profit
+- Units sold
+- Total products
+
+## 🖱️Interactive Filters
+- Category
+- Customer segment
+- Payment method
+- Sales channel
 
 ## 📓Kaggle Notebook
 https://www.kaggle.com/code/reshmaharidhas/lulu-hypermarket-sales-analysis
@@ -41,6 +68,9 @@ https://www.kaggle.com/code/reshmaharidhas/lulu-hypermarket-sales-analysis
 - Seaborn
 - Plotly
 - Tableau
+
+## 🗄️Database Development
+- MySQL Workbench - original SQL development and testing
 
 ## 💻License
 MIT
