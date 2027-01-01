@@ -4,6 +4,7 @@
   <img alt="GitHub top language" src="https://img.shields.io/github/languages/top/reshmaharidhas/Lulu-Hypermarket-Sales-Analysis?labelColor=%23000000">
   <img alt="GitHub language count" src="https://img.shields.io/github/languages/count/reshmaharidhas/Lulu-Hypermarket-Sales-Analysis?labelColor=%23000000">
   <img alt="GitHub Created At" src="https://img.shields.io/github/created-at/reshmaharidhas/Lulu-Hypermarket-Sales-Analysis">
+  <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/reshmaharidhas/Lulu-Hypermarket-Sales-Analysis?labelColor=%23000000">
   <img alt="GitHub License" src="https://img.shields.io/github/license/reshmaharidhas/Lulu-Hypermarket-Sales-Analysis?labelColor=%23000000">
 </p>
 
@@ -71,6 +72,13 @@ https://www.kaggle.com/code/reshmaharidhas/lulu-hypermarket-sales-analysis
 
 ## 🗄️Database Development
 - MySQL Workbench - original SQL development and testing
+
+## 💻Visualizations
+![](plots/count_of_transactions_by_store_branch_in_uae.png)
+![](plots/correlation_heatmap_of_discounted_grocery_freshfoods_category_at_festivalcity_branch_in_2024.png)
+![](plots/yoy_order_growth_rate_at_festivalcity_branch_by_discount_availability.png)
+![](plots/quarterwise_aov_of_product_subcategories_at_festivalcity_branch_in_2024.png)
+
 
 ## 💻License
 MIT
